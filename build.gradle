@@ -36,7 +36,7 @@ repositories {
 
 // this is the version of the jar-files of Apache POI that are used for testing
 if (!project.hasProperty('poiVersion')) {
-	ext.poiVersion = '6.0.0'
+	ext.poiVersion = '6.0.1'
 }
 
 if (!project.hasProperty('closeTest')) {
